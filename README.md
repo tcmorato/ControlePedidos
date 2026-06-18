@@ -1,4 +1,5 @@
 # Controle de Pedidos e Clientes
+### Desenvolvido por: Laura Miranda e Túlio Canavesi Morato
 
 Aplicativo Android desenvolvido em **Kotlin** com **Jetpack Compose** para gerenciamento completo de clientes, produtos e pedidos. Projeto final da disciplina de Introdução a Dispositivos Móveis do IFSP.
 
